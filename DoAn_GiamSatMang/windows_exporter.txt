@@ -1,0 +1,7 @@
+Windows Exporter
+
+IP: 192.168.254.135
+
+Port: 9182
+
+Monitoring Windows Server

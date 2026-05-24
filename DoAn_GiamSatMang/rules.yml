@@ -1,0 +1,25 @@
+groups:
+
+  - name: apache_rules
+
+    rules:
+
+      - alert: ApacheDown
+
+        expr: up{job="apache_exporter"} == 0
+
+        for: 1m
+
+
+
+        labels:
+
+          severity: critical
+
+
+
+        annotations:
+
+          summary: "Apache server down"
+
+          description: "Apache exporter is not responding"
